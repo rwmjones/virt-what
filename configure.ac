@@ -49,6 +49,7 @@ tests="\
 	esx4.1 \
 	google-cloud \
 	hyperv \
+	hyperv-arm \
 	illumos-lx \
 	kvm \
 	kvm-explicit-cpu \
@@ -101,6 +102,7 @@ AC_CONFIG_FILES([Makefile
 	         tests/esx4.1/Makefile
 		 tests/google-cloud/Makefile
 	         tests/hyperv/Makefile
+	         tests/hyperv-arm/Makefile
 	         tests/illumos-lx/Makefile
 	         tests/kvm/Makefile
 	         tests/kvm-explicit-cpu/Makefile
